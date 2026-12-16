@@ -6,7 +6,7 @@ DEFAULT_RELAYER = "http://localhost:8080"
 def probe(base_url: str = DEFAULT_RELAYER) -> None:
     print("checking relayer...")
     try:
-        urllib.request.urlopen(base_url + "/health", timeout=5)
+        urllib.request.urlopen(base_url + "/health", timeout=3)
         print("relayer healthy")
     except Exception:
         print("relayer unreachable")
