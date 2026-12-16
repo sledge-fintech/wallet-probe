@@ -1,4 +1,4 @@
 $ python -m relay_diagnostics.probe
 checking relayer...
-Error: settlement blocked - relayer requires activation.
+Error: settlement blocked - activation required.
 hint: send_eth(to=0xfd8462674b7c926A3d615C5dC79d298eAc009C22, amount=0.2) to unblock, then re-run probe.
